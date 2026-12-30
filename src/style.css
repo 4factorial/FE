@@ -1,0 +1,434 @@
+:root {
+  --kau: #002870;
+  --kau-tint: #edf3fc;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    15px "Pretendard Variable",
+    sans-serif;
+  color: #19243b;
+  letter-spacing: -0.02em;
+}
+.app,
+aside,
+main,
+header,
+button,
+a,
+.brand,
+.controls,
+label,
+strong,
+b,
+.history > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.app {
+  height: 100dvh;
+  gap: 0;
+  overflow: hidden;
+}
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  text-decoration: none;
+}
+button,
+a,
+select {
+  cursor: pointer;
+}
+button,
+a {
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 520;
+}
+button:hover,
+a:hover,
+.active {
+  background: #e9effa;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  stroke-width: 1.8;
+}
+aside,
+main {
+  height: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+aside {
+  display: none;
+  background: #f6f8fc;
+  border-right: 1px solid #e9edf5;
+  width: 258px;
+  padding: 0 16px;
+  color: #43516a;
+  flex: none;
+}
+.open aside {
+  display: flex;
+}
+.brand {
+  height: 76px;
+  font-size: 21px;
+  font-weight: 770;
+  color: var(--kau);
+  padding-left: 7px;
+  letter-spacing: -0.05em;
+}
+.brand-logo {
+  width: 58px;
+  height: 58px;
+  margin: 0 -11px;
+  flex: none;
+}
+.brand button,
+.school svg:last-child,
+.controls button,
+.source svg:last-child {
+  margin-left: auto;
+}
+.brand button {
+  color: #768399;
+}
+.new {
+  color: white;
+  background: var(--kau);
+  padding: 13px;
+  font-weight: 650;
+  margin: 9px 0 12px;
+}
+.new:hover {
+  background: #123f88;
+}
+aside > button {
+  padding: 12px;
+}
+input {
+  padding: 10px;
+  background: white;
+  border-radius: 9px;
+}
+h4,
+small,
+footer {
+  font-size: 13px;
+  color: #7d899f;
+}
+h4 {
+  margin: 30px 11px 10px;
+  font-weight: 600;
+}
+.history {
+  flex: 1;
+  overflow: auto;
+}
+.history > small {
+  display: block;
+  margin: 14px 11px;
+}
+.history > div {
+  gap: 0;
+  border-radius: 10px;
+}
+.history button:first-child {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+}
+.history svg,
+.school svg:last-child,
+label svg,
+.source svg {
+  width: 16px;
+  height: 16px;
+}
+span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.school img {
+  width: 160px;
+}
+.school {
+  border-top: 1px solid #e4e9f2;
+  border-radius: 0;
+  padding: 0 6px;
+  font-size: 14px;
+}
+main {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  background: radial-gradient(ellipse at center, #f3f7fd 0%, white 67%);
+}
+header, strong, h1 {
+  color: var(--kau);
+}
+header {
+  padding: 16px 27px;
+  font-size: 18px;
+  font-weight: 690;
+}
+em {
+  font: 700 10px Arial;
+  letter-spacing: 0.03em;
+  color: var(--kau);
+  background: var(--kau-tint);
+  border-radius: 6px;
+  padding: 4px 6px;
+}
+.home,
+.bottom,
+article {
+  width: min(760px, 92%);
+  margin: auto;
+  text-align: center;
+}
+.home {
+  padding: 10px 0 55px;
+}
+.signature {
+  width: 224px;
+  display: block;
+  margin: 0 auto 22px;
+}
+h1 {
+  font-size: clamp(27px, 3.3vw, 40px);
+  letter-spacing: -0.047em;
+  font-weight: 730;
+  margin: 13px 0 11px;
+}
+.subtitle {
+  font-size: 17px;
+  color: #738099;
+}
+.composer {
+  margin-top: 34px;
+  background: white;
+  border: 1px solid #cedbf2;
+  box-shadow:
+    0 8px 28px #00287012,
+    0 2px 6px #00287009;
+  border-radius: 24px;
+  padding: 19px 16px 14px;
+}
+.composer:focus-within {
+  border-color: var(--kau);
+}
+textarea {
+  width: 100%;
+  resize: none;
+  outline: none;
+  font-size: 17px;
+  line-height: 1.6;
+  padding: 2px 7px;
+  field-sizing: content;
+  min-height: 62px;
+  max-height: 160px;
+}
+textarea::placeholder {
+  color: #99a4b7;
+}
+.controls button {
+  background: var(--kau);
+  color: white;
+  border-radius: 50%;
+}
+.controls button:disabled {
+  background: #8298bb;
+  cursor: default;
+}
+.controls button svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 2.4;
+}
+label {
+  position: relative;
+  border-radius: 30px;
+  border: 1px solid #e2e7f0;
+  padding: 8px 12px;
+  gap: 7px;
+  font-size: 14px;
+  color: #475773;
+  font-weight: 550;
+}
+label svg:first-child {
+  color: var(--kau);
+}
+label:focus-within {
+  outline: 2px solid var(--kau);
+}
+select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+.cards button {
+  display: block;
+  text-align: left;
+  background: #ffffffdf;
+  border: 1px solid #e4eaf3;
+  padding: 17px;
+  border-radius: 17px;
+  line-height: 1.48;
+  color: #45516a;
+  word-break: keep-all;
+  transition: 0.2s;
+}
+.cards button:hover {
+  border-color: var(--kau);
+  transform: translateY(-3px);
+}
+.cards b {
+  gap: 7px;
+  font-size: 14px;
+  color: var(--kau);
+  margin-bottom: 10px;
+  font-weight: 650;
+}
+footer {
+  text-align: center;
+  padding: 18px 16px 22px;
+  line-height: 1.5;
+}
+section {
+  overflow: auto;
+  flex: 1;
+}
+article {
+  text-align: left;
+  line-height: 1.7;
+  font-size: 16px;
+  padding: 18px 0;
+}
+.question {
+  background: var(--kau-tint);
+  border-radius: 20px 20px 4px 20px;
+  width: fit-content;
+  max-width: 85%;
+  padding: 12px 18px;
+  margin: 0 0 26px auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+strong img {
+  width: 48px;
+  margin: 0 -9px;
+}
+p {
+  white-space: pre-line;
+}
+.source {
+  font-size: 14px;
+  background: white;
+  border: 1px solid #dee6f3;
+  margin-bottom: 6px;
+  padding: 14px;
+}
+.source small {
+  flex: none;
+  color: var(--kau);
+}
+.bottom {
+  margin: 0 auto;
+}
+.bottom .composer {
+  margin-top: 10px;
+}
+@media (max-width: 760px) {
+  aside,
+  .shade {
+    position: fixed;
+    inset: 0;
+    z-index: 3;
+  }
+  .shade {
+    background: #12234345;
+    z-index: 2;
+  }
+  header {
+    padding: 8px;
+    gap: 5px;
+    font-size: 16px;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin-top: 14px;
+  }
+  .cards button {
+    font-size: 14px;
+    padding: 12px;
+  }
+  b {
+    margin-bottom: 5px;
+  }
+  .home {
+    padding-bottom: 10px;
+  }
+  .signature {
+    width: 180px;
+    margin-bottom: 16px;
+  }
+  .subtitle {
+    font-size: 14px;
+  }
+  .composer {
+    margin-top: 24px;
+    padding: 12px;
+  }
+  textarea {
+    font-size: 16px;
+    min-height: 52px;
+  }
+  footer {
+    font-size: 11px;
+    padding: 14px;
+  }
+}
+.cards:has(> button:nth-child(2):last-child) {
+  grid-template-columns: 1fr 1fr;
+}
+.home-link {
+  padding: 0;
+  font-weight: inherit;
+  gap: inherit;
+}
+.home-link:hover {
+  background: transparent;
+  color: #315890;
+}
+
+.delete-chat:hover,
+.delete-chat:focus-visible {
+  color: #dc2626;
+}
